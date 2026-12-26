@@ -9,12 +9,6 @@ class Solution {
             dp[0][i]=m[0][i];
         }
         for(int i=1;i<l;i++){
-            dp[i][0]=m[i][0]+Math.min(dp[i-1][0],dp[i-1][1]);
-        }
-        for(int i=1;i<l;i++){
-            dp[i][l-1]=m[i][l-1]+Math.min(dp[i-1][l-1],dp[i-1][l-2]);
-        }
-        for(int i=1;i<l;i++){
             for(int j=0;j<l;j++){
                 if(j==0)
                      dp[i][0]=m[i][0]+Math.min(dp[i-1][0],dp[i-1][1]);
